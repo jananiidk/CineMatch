@@ -1,0 +1,14 @@
+venv/
+
+__pycache__/
+
+models/movie_embeddings.pkl
+
+.envgit 
+data/raw/
+data/processed/
+models/
+
+venv/
+__pycache__/
+.env
